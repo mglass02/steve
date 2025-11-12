@@ -1,0 +1,36 @@
+{
+  "name": "steve",
+  "version": "1.0.0",
+  "description": "Strategic Task Execution & Virtual Executive",
+  "author": "Your Name",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.steve.ai",
+    "productName": "Steve",
+    "files": ["**/*"],
+    "mac": {
+      "icon": "icon.png",
+      "target": "dmg"
+    },
+    "win": {
+      "icon": "icon.png",
+      "target": "nsis"
+    },
+    "linux": {
+      "icon": "icon.png",
+      "target": "AppImage"
+    }
+  }
+}

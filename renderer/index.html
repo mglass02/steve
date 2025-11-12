@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Steve – Private AI Executive</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Marked.js for Markdown parsing -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/marked/marked@4.0.0/lib/marked.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked@4.0.0/lib/marked.umd.js"></script>
+
+  <!-- Highlight.js for code syntax -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/vs2015.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/highlight.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/languages/bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/languages/python.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/languages/javascript.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/languages/json.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <h1>steve</h1>
+      <p class="subtitle">Strategic Task Execution and Virtual Executive</p>
+    </header>
+
+    <main class="chat-card">
+      <div id="chat" class="chat-window"></div>
+
+      <div class="input-section">
+        <textarea id="input" placeholder="Ask Steve to draft, summarize, plan, or solve..." rows="1"></textarea>
+        <button id="sendBtn" class="send-btn">Send</button>
+      </div>
+
+      <footer class="tip-footer">
+        <p>Try: “draft a decline email”, “summarize this PDF”, “outline my 2025 goals”</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
